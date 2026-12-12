@@ -1,0 +1,13 @@
+{
+	"appId": "nl.zwemvoorspel.app",
+	"appName": "De Zwemvoorspel App",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 0
+		}
+	}
+}
